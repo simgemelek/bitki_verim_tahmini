@@ -1,0 +1,37 @@
+================================================================
+  AKILLI BİTKİ / BUĞDAY VERİM TAHMİN ARACI (MİNİ UYGULAMA)
+  Örnek Çalıştırma Çıktısı (Aşama 6)
+  Hazırlayan: Simge Melek Mercan
+================================================================
+Komut: .venv\Scripts\python.exe tahmin_araci.py
+
+Model hazır! (Doğrusal Regresyon | Test R² Skoru: 0.96 / %96.0)
+Tarla ve iklim verilerini girerek dekar başına verim tahmini alabilirsiniz.
+
+Ortalama yetişme dönemi sıcaklığı °C (10 - 35): 18.5
+Sezonluk toplam yağış miktarı mm (100 - 900): 560
+Kullanılan gübre miktarı kg/dekar (0 - 60): 32
+Ortalama toprak nem oranı % (10 - 90): 60
+
+--- VERİM TAHMİN SONUCU ---
+Girdiler : Sıcaklık=18.5°C | Yağış=560.0 mm | Gübre=32.0 kg/da | Toprak Nemi=%60.0
+Tahmin   : 539.5 kg/dekar (YÜKSEK VERİM)
+Yorum    : Mükemmel! Bu koşullarda dekar başına yaklaşık 539.5 kg buğday verimi beklenmektedir. İklim ve tarla girdi dengesi oldukça idealdir; mevcut bakım planını koruyabilirsiniz.
+---------------------------
+
+Başka bir tarla için tahmin yapmak ister misiniz? (e/h): e
+
+Ortalama yetişme dönemi sıcaklığı °C (10 - 35): 25.0
+Sezonluk toplam yağış miktarı mm (100 - 900): 260
+Kullanılan gübre miktarı kg/dekar (0 - 60): 15
+Ortalama toprak nem oranı % (10 - 90): 30
+
+--- VERİM TAHMİN SONUCU ---
+Girdiler : Sıcaklık=25.0°C | Yağış=260.0 mm | Gübre=15.0 kg/da | Toprak Nemi=%30.0
+Tahmin   : 240.4 kg/dekar (DÜŞÜK VERİM (RİSKLİ))
+Yorum    : Dikkat! Kuraklık/girdi yetersizliği nedeniyle tahmini verim 240.4 kg/dekar ile düşük seviyededir. Verimi artırmak için yağış düşük olduğu için destek sulama planlamanız, toprak analizi doğrultusunda gübrelemeyi 24–30 kg/dekar bandına çıkarmanız, toprak nemini koruyan malçlama veya damla sulama uygulamanız, sıcaklık stresine dayanıklı buğday çeşidi ve erken ekim tercih etmeniz önerilir.
+---------------------------
+
+Başka bir tarla için tahmin yapmak ister misiniz? (e/h): h
+
+Verim tahmin aracı kapatılıyor. Bereketli hasatlar dileriz!
